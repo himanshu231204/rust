@@ -42,7 +42,7 @@ flowchart TD
 
 ### Week 1 — Setup, syntax and control flow
 
-- [ ] Why Rust: safety, performance, ownership, zero-cost abstractions and tradeoffs.
+- [ ] [Why Rust: safety, performance, ownership, zero-cost abstractions and tradeoffs](notes/01-foundations/01-why-rust.md).
 - [ ] Compare Rust with Python and C++: compilation, runtime, memory management and ecosystem.
 - [ ] Install Rustup, stable Rust, Cargo, rustfmt, Clippy and rust-analyzer.
 - [ ] Understand source code, compilation, linking, debug/release profiles and Cargo project layout.
